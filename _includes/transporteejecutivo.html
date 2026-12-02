@@ -244,7 +244,13 @@
             con servicio premium.</p>
         </div>
         <div>
-          <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+          <form action="/forms/contacto.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <!-- Anti-spam: campo trampa (debe quedar vacío), origen y token firmado -->
+            <div class="hp-field" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+              <label>No llenar este campo<input type="text" name="website" tabindex="-1" autocomplete="off" value=""></label>
+            </div>
+            <input type="hidden" name="form_source" value="transporte">
+            <input type="hidden" name="form_token" value="">
             <div class="row gy-4">
               <div class="col-md-6">
                 <input type="text" name="name" class="form-control" placeholder="Nombre" required>

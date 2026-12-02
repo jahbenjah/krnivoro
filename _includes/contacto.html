@@ -47,9 +47,16 @@
             </div>
 
             <div class="col-lg-8">
-                <form id="contact-form" action="/forms/enviarcorreo.php" method="post" role="form" class="php-email-form" data-aos="fade-up"
+                <form id="contact-form" action="/forms/contacto.php" method="post" role="form" class="php-email-form" data-aos="fade-up"
                     data-aos-delay="200">
                     <div class="row gy-4">
+
+                        <!-- Anti-spam: campo trampa (debe quedar vacío), origen y token firmado -->
+                        <div class="hp-field" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+                            <label>No llenar este campo<input type="text" name="website" tabindex="-1" autocomplete="off" value=""></label>
+                        </div>
+                        <input type="hidden" name="form_source" value="contacto">
+                        <input type="hidden" name="form_token" value="">
 
                         <div class="col-md-6">
                             <input type="text" name="name" class="form-control" id="name" placeholder="Nombre" required="">

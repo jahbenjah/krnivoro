@@ -3,3 +3,7 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# Credenciales del formulario de contacto
+forms/mail-config.php
+krnivoro-mail-config.php

@@ -42,6 +42,8 @@ twitter:
 #     output: true
 
 exclude:
+  - krnivoro-mail-config.php
+  - forms/mail-config.php
   - .sass-cache/
   - .jekyll-cache/
   - gemfiles/
